@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "date": "25/12/2026",
   "download_url": "https://github.com/XayKo57/xyk-opti/releases/latest/download/XYK_OPTI.exe",
   "changelog": "Lancement officiel de XYK OPTI v1.0.0 !\n- Cockpit temps reel avec courbes Sparkline (CPU, GPU NVML natif, RAM, Stockage), diagnostic PC et Benchmark Avant/Apres\n- Studio d'optimisation complet & 100% reversible : Noyau & Zero-Delay, GPU/CPU & Affinite IRQ, Pack Anti-Stutter 0.1%/1% Lows, Centre BIOS/UEFI, Debloat & 34 Services 3-etats\n- Outils joueurs : Auto-Game Booster personnalisable, Detecteur d'overlays & FPS-Killers, Configurateur Multi-Jeux (Fortnite, Valorant, CS2, Apex, COD), Reseau Zero-Jitter + Benchmark DNS + Test Bufferbloat\n- Securite & maintenance : Backup Registre automatique (.reg), Point de Restauration, Mode Safe complet, Gestionnaire de Processus, SMART/DISM & Mode Streamer (HWID masque)"
