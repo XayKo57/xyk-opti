@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "date": "26/12/2026",
   "download_url": "https://github.com/XayKo57/xyk-opti/releases/latest/download/XYK_OPTI.exe",
-  "changelog": "XYK OPTI v1.0.6 — Connexion Compte Discord (PDP & Pseudo) & Compte epure :\n- Connexion officielle Discord OAuth2 + PKCE (S256, zero secret dans le .exe) pour lier ton compte Discord en 1 clic\n- Affichage automatique de ta photo de profil Discord et de ton pseudo dans la banniere Compte et dans la barre superieure (avec mise en cache locale, Actualiser et Deconnecter)\n- Suppression du bloc redondant 'Studio de Themes' dans l'onglet Compte (les 7 pastilles de couleur restent accessibles a cote du score dans le header)\n- Inclut tous les correctifs precedents (Timer 0.50 ms keepalive WPF, Fullscreen Optimizations, stabilite et securite)"
+  "changelog": "XYK OPTI v1.0.7 — Refonte & Correctifs Gestionnaire de Processus & Priorites :\n- Memoire RAM exacte alignee sur le Gestionnaire des taches Windows (Private Working Set / WorkingSetPrivate) + regroupement par application (avec bascule Vue Groupee / Par PID)\n- Moteur Win32 natif de priorite CPU (SeDebugPrivilege + SetPriorityClass + opt-out EcoQoS / Mode Efficacite Windows 11 + verification reelle apres ecriture : fini les faux toasts verts)\n- Nouveau bouton 'Fixe' pour verrouiller durablement la priorite d'une app dans Windows (Registre IFEO + prefs.xml + maintien auto) afin qu'elle ne se reset plus apres redemarrage ou MAJ\n- Protection automatique de Secure System et de tous les processus noyau/PPL inaccessibles, garde anti-chevauchement sur l'actualisation et layout adaptatif sans boutons coupes"
 }
